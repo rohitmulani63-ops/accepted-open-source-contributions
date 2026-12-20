@@ -22,6 +22,7 @@ The tables and lists below say what most of these changes did.
 
 | Date confirmed | Project | Issue | Pull request | What changed | Why it mattered |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 | Appium | [#23275](https://github.com/appium/appium/issues/23275) (one part) | [#23340](https://github.com/appium/appium/pull/23340) | The docs scaffold writes each file with the serializer of its task, so `appium-docs init` writes YAML to `mkdocs.yml`, with 11 unit tests | `init` no longer fills `mkdocs.yml` with JSON, and `init --force` no longer turns an existing YAML file into JSON |
 | 2026-12-14 | Appium | [#23275](https://github.com/appium/appium/issues/23275) (one part) | [#23333](https://github.com/appium/appium/pull/23333) | Added a unit spec for the zip extractor: short reads, oversized symlink targets, a wrong entry signature and a truncated archive | These error paths in the `support` package now have direct tests |
 | 2026-12-14 | Appium | [#23275](https://github.com/appium/appium/issues/23275) (one part) | [#23292](https://github.com/appium/appium/pull/23292) | Two server-start tests now wait until the server answers on `/status` | The old tests also passed when the server hung and never started |
 | 2026-12-09 | Appium | [#23275](https://github.com/appium/appium/issues/23275) (one part) | [#23296](https://github.com/appium/appium/pull/23296) | The download tests close their file server and its open connections directly | Removed a fixed one-second sleep from the tests |
