@@ -22,6 +22,7 @@ The tables and lists below say what most of these changes did.
 
 | Date confirmed | Project | Issue | Pull request | What changed | Why it mattered |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | Appium | — | [#23383](https://github.com/appium/appium/pull/23383) | The execute-driver plugin runs scripts that end with a `//` comment, and reports a thrown value that isn't an `Error`, with tests | These scripts no longer stop with `Unexpected end of input`, and the client sees what the script threw |
 | 2026-12-23 | Appium Inspector | — | [#3479](https://github.com/appium/appium-inspector/pull/3479) | Corrected invalid calls in the C# code written by the recorder, with unit tests | In a check of 287 generated C# files with client 9.1.0, 91 didn't compile before and 23 don't now. `SetUp` no longer throws when `appium:automationName` is set |
 | 2026-12-23 | Appium Inspector | — | [#3478](https://github.com/appium/appium-inspector/pull/3478) | The Commands tab runs one command at a time, and a result keeps the name of its own command (built the way the maintainers suggested) | Closing a command's window before its result arrives no longer crashes the Inspector |
 | 2026-12-23 | Appium Inspector | — | [#3477](https://github.com/appium/appium-inspector/pull/3477) | Fixed two calls in the WebdriverIO code written by the recorder: scripts without arguments and `rotateDevice`, with a unit test for the scripts | The recorded code no longer stops with "Wrong parameters applied" at these calls |
