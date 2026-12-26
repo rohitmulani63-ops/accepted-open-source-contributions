@@ -22,6 +22,7 @@ The tables and lists below say what most of these changes did.
 
 | Date confirmed | Project | Issue | Pull request | What changed | Why it mattered |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | e18e CLI | — | [#304](https://github.com/e18e/cli/pull/304) | `migrate` keeps every migration when it runs for several packages, by name or with `--all`, with a test | Before, a file kept only the last package's result, and earlier changes were lost |
 | 2026-12-26 | Appium | — | [#23386](https://github.com/appium/appium/pull/23386) | `appium-docs build` and `appium-docs validate` find an installed MkDocs whose script isn't in `PATH`, with unit tests | With click 8.2.0 or later, they no longer stop with `Could not find MkDocs executable` in that case |
 | 2026-12-24 | Appium | — | [#23383](https://github.com/appium/appium/pull/23383) | The execute-driver plugin runs scripts that end with a `//` comment, and reports a thrown value that isn't an `Error`, with tests | These scripts no longer stop with `Unexpected end of input`, and the client sees what the script threw |
 | 2026-12-23 | Appium Inspector | — | [#3479](https://github.com/appium/appium-inspector/pull/3479) | Corrected invalid calls in the C# code written by the recorder, with unit tests | In a check of 287 generated C# files with client 9.1.0, 91 didn't compile before and 23 don't now. `SetUp` no longer throws when `appium:automationName` is set |
