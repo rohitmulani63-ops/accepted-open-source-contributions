@@ -22,6 +22,7 @@ The tables and lists below say what most of these changes did.
 
 | Date confirmed | Project | Issue | Pull request | What changed | Why it mattered |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 | pyenv | [#2334](https://github.com/pyenv/pyenv/issues/2334) (one step) | [#3770](https://github.com/pyenv/pyenv/pull/3770) | `pyenv install-prerequisites` also installs the build dependencies in Fedora, with `dnf`, with tests | Before, this command only worked on systems with `apt-get` |
 | 2026-12-26 | e18e CLI | — | [#304](https://github.com/e18e/cli/pull/304) | `migrate` keeps every migration when it runs for several packages, by name or with `--all`, with a test | Before, a file kept only the last package's result, and earlier changes were lost |
 | 2026-12-26 | Appium | — | [#23386](https://github.com/appium/appium/pull/23386) | `appium-docs build` and `appium-docs validate` find an installed MkDocs whose script isn't in `PATH`, with unit tests | With click 8.2.0 or later, they no longer stop with `Could not find MkDocs executable` in that case |
 | 2026-12-24 | Appium | — | [#23383](https://github.com/appium/appium/pull/23383) | The execute-driver plugin runs scripts that end with a `//` comment, and reports a thrown value that isn't an `Error`, with tests | These scripts no longer stop with `Unexpected end of input`, and the client sees what the script threw |
