@@ -22,6 +22,7 @@ The tables and lists below say what most of these changes did.
 
 | Date confirmed | Project | Issue | Pull request | What changed | Why it mattered |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 | Appium Inspector | — | [#3481](https://github.com/appium/appium-inspector/pull/3481) | The webmate tab accepts a custom host without a scheme, like `selenium.webmate.io`, with unit tests | Before, that host failed with "Invalid URL", and with a port the Inspector tried to connect to `127.0.0.1` |
 | 2026-12-27 | e18e CLI | — | [#305](https://github.com/e18e/cli/pull/305) | `analyze` counts each file once in its install size, with a test | Before, every script that npm links in `node_modules/.bin` was counted twice |
 | 2026-12-27 | pyenv | [#2334](https://github.com/pyenv/pyenv/issues/2334) (one step) | [#3770](https://github.com/pyenv/pyenv/pull/3770) | `pyenv install-prerequisites` also installs the build dependencies in Fedora, with `dnf`, with tests | Before, this command only worked on systems with `apt-get` |
 | 2026-12-26 | e18e CLI | — | [#304](https://github.com/e18e/cli/pull/304) | `migrate` keeps every migration when it runs for several packages, by name or with `--all`, with a test | Before, a file kept only the last package's result, and earlier changes were lost |
