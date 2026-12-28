@@ -22,6 +22,8 @@ The tables and lists below say what most of these changes did.
 
 | Date confirmed | Project | Issue | Pull request | What changed | Why it mattered |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | e18e CLI | — | [#309](https://github.com/e18e/cli/pull/309) | `migrate` writes and counts only the files that a codemod changed, with tests (finished together with the maintainer) | Before, it counted every file it looked at as migrated, and a file in another encoding, like latin1, could be damaged |
+| 2026-12-28 | Appium Inspector | — | [#3487](https://github.com/appium/appium-inspector/pull/3487) | The RobotActions tab checks its host the way the webmate tab does, with unit tests (built the way the maintainers suggested) | Before, `acme.example.com:abc` was used as the host as it was, and with `https:/acme.example.com` the Inspector tried to connect to a host called `https` |
 | 2026-12-27 | e18e CLI | — | [#306](https://github.com/e18e/cli/pull/306) | `migrate` ignores nested `node_modules` folders too, with a test | Before, in a monorepo it could also rewrite installed packages, for example in `packages/a/node_modules` |
 | 2026-12-27 | Appium Inspector | — | [#3481](https://github.com/appium/appium-inspector/pull/3481) | The webmate tab accepts a custom host without a scheme, like `selenium.webmate.io`, with unit tests | Before, that host failed with "Invalid URL", and with a port the Inspector tried to connect to `127.0.0.1` |
 | 2026-12-27 | e18e CLI | — | [#305](https://github.com/e18e/cli/pull/305) | `analyze` counts each file once in its install size, with a test | Before, every script that npm links in `node_modules/.bin` was counted twice |
